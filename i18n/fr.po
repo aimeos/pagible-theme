@@ -2211,6 +2211,7 @@ msgctxt "fh"
 msgid "Custom JavaScript code added to all pages"
 msgstr "Code JavaScript personnalisé ajouté à toutes les pages"
 
+#. atelier::*
 #. aura::*
 #. estate::*
 #. folio::*
@@ -2219,45 +2220,39 @@ msgctxt "fn"
 msgid "Location"
 msgstr "Localisation"
 
-#. aura::*
-#. bloom::*
-#. brew::*
-#. counsel::*
-#. drive::*
-#. flow::*
-#. folio::*
-#. glow::*
-#. grove::*
-#. mane::*
-#. medical::*
-#. paws::*
-#. solar::*
-#. solid::*
-#. tonic::*
-#. torque::*
-#. volt::*
-#: schema.json
-msgctxt "fn"
-msgid "email"
-msgstr "E-mail"
-
-#. aura::*
-#. folio::*
-#. manual::*
-#: schema.json
-msgctxt "fh"
-msgid "Rounding of corners as CSS length, e.g. 0.5rem or 0 for sharp corners"
-msgstr "Arrondi des angles en tant que valeur de longueur CSS, par exemple 0.5rem ou 0 pour des angles vifs"
-
-#. bloom::*
+#. atelier::*
 #. drive::*
 #. estate::*
-#. feast::*
 #: schema.json
 msgctxt "fn"
-msgid "Price"
-msgstr "Prix"
+msgid "Status"
+msgstr "Statut"
 
+#. atelier::*
+#. bloom::*
+#. drive::*
+#: schema.json
+msgctxt "fh"
+msgid "Optional introduction shown below the headline"
+msgstr "Introduction facultative affichée sous le titre"
+
+#. atelier::*
+#. bloom::*
+#. drive::*
+#: schema.json
+msgctxt "op"
+msgid "Grid"
+msgstr "Grille"
+
+#. atelier::*
+#. drive::*
+#. estate::*
+#: schema.json
+msgctxt "fn"
+msgid "Show filters"
+msgstr "Afficher les filtres"
+
+#. atelier::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2279,6 +2274,7 @@ msgctxt "fn"
 msgid "Street address"
 msgstr "Adresse"
 
+#. atelier::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2301,6 +2297,7 @@ msgctxt "fh"
 msgid "Street and house number"
 msgstr "Rue et numéro"
 
+#. atelier::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2322,6 +2319,7 @@ msgctxt "fn"
 msgid "Postal code"
 msgstr "Code postal"
 
+#. atelier::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2343,6 +2341,7 @@ msgctxt "fh"
 msgid "Postal code of the business"
 msgstr "Code postal de l'entreprise"
 
+#. atelier::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2367,6 +2366,7 @@ msgctxt "fn"
 msgid "City"
 msgstr "Ville"
 
+#. atelier::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2388,6 +2388,7 @@ msgctxt "fh"
 msgid "City the business is located in"
 msgstr "Ville où se trouve l'entreprise"
 
+#. atelier::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2411,6 +2412,7 @@ msgctxt "fn"
 msgid "Country code"
 msgstr "Code pays"
 
+#. atelier::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2434,6 +2436,7 @@ msgctxt "fh"
 msgid "Two letter ISO country code, e.g. DE or US"
 msgstr "Code pays ISO à deux lettres, par exemple DE ou US"
 
+#. atelier::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2456,6 +2459,407 @@ msgstr "Code pays ISO à deux lettres, par exemple DE ou US"
 msgctxt "fn"
 msgid "telephone"
 msgstr "Téléphone"
+
+#. atelier::*
+#. aura::*
+#. bloom::*
+#. brew::*
+#. counsel::*
+#. drive::*
+#. flow::*
+#. folio::*
+#. glow::*
+#. grove::*
+#. mane::*
+#. medical::*
+#. paws::*
+#. solar::*
+#. solid::*
+#. tonic::*
+#. torque::*
+#. volt::*
+#: schema.json
+msgctxt "fn"
+msgid "email"
+msgstr "E-mail"
+
+#. atelier::*
+#. bloom::*
+#. drive::*
+#. glow::*
+#. grove::*
+#. launch::*
+#. mane::*
+#. tonic::*
+#. torque::*
+#: schema.json
+msgctxt "fn"
+msgid "Notice"
+msgstr "Mention"
+
+#. atelier::*
+#. bloom::*
+#. brew::*
+#. drive::*
+#. flow::*
+#. glow::*
+#. mane::*
+#. medical::*
+#. paws::*
+#. solar::*
+#. solid::*
+#. taste::*
+#. tonic::*
+#. torque::*
+#. volt::*
+#: schema.json
+msgctxt "fn"
+msgid "Opening hours"
+msgstr "Horaires d'ouverture"
+
+#. atelier::*
+#. bloom::*
+#. brew::*
+#. counsel::*
+#. drive::*
+#. flow::*
+#. glow::*
+#. grove::*
+#. mane::*
+#. medical::*
+#. paws::*
+#. solar::*
+#. solid::*
+#. taste::*
+#. tonic::*
+#. torque::*
+#. volt::*
+#: schema.json
+msgctxt "fn"
+msgid "day"
+msgstr "Jour"
+
+#. atelier::*
+#. bloom::*
+#. brew::*
+#. counsel::*
+#. drive::*
+#. flow::*
+#. glow::*
+#. grove::*
+#. mane::*
+#. medical::*
+#. paws::*
+#. solar::*
+#. solid::*
+#. taste::*
+#. tonic::*
+#. torque::*
+#. volt::*
+#: schema.json
+msgctxt "fh"
+msgid "Day of the week"
+msgstr "Jour de la semaine"
+
+#. atelier::*
+#. bloom::*
+#. brew::*
+#. counsel::*
+#. drive::*
+#. flow::*
+#. glow::*
+#. grove::*
+#. mane::*
+#. medical::*
+#. paws::*
+#. solar::*
+#. solid::*
+#. street::*
+#. taste::*
+#. tonic::*
+#. torque::*
+#. volt::*
+#: schema.json
+msgctxt "op"
+msgid "Monday"
+msgstr "Lundi"
+
+#. atelier::*
+#. bloom::*
+#. brew::*
+#. counsel::*
+#. drive::*
+#. flow::*
+#. glow::*
+#. grove::*
+#. mane::*
+#. medical::*
+#. paws::*
+#. solar::*
+#. solid::*
+#. street::*
+#. taste::*
+#. tonic::*
+#. torque::*
+#. volt::*
+#: schema.json
+msgctxt "op"
+msgid "Tuesday"
+msgstr "Mardi"
+
+#. atelier::*
+#. bloom::*
+#. brew::*
+#. counsel::*
+#. drive::*
+#. flow::*
+#. glow::*
+#. grove::*
+#. mane::*
+#. medical::*
+#. paws::*
+#. solar::*
+#. solid::*
+#. street::*
+#. taste::*
+#. tonic::*
+#. torque::*
+#. volt::*
+#: schema.json
+msgctxt "op"
+msgid "Wednesday"
+msgstr "Mercredi"
+
+#. atelier::*
+#. bloom::*
+#. brew::*
+#. counsel::*
+#. drive::*
+#. flow::*
+#. glow::*
+#. grove::*
+#. mane::*
+#. medical::*
+#. paws::*
+#. solar::*
+#. solid::*
+#. street::*
+#. taste::*
+#. tonic::*
+#. torque::*
+#. volt::*
+#: schema.json
+msgctxt "op"
+msgid "Thursday"
+msgstr "Jeudi"
+
+#. atelier::*
+#. bloom::*
+#. brew::*
+#. counsel::*
+#. drive::*
+#. flow::*
+#. glow::*
+#. grove::*
+#. mane::*
+#. medical::*
+#. paws::*
+#. solar::*
+#. solid::*
+#. street::*
+#. taste::*
+#. tonic::*
+#. torque::*
+#. volt::*
+#: schema.json
+msgctxt "op"
+msgid "Friday"
+msgstr "Vendredi"
+
+#. atelier::*
+#. bloom::*
+#. brew::*
+#. counsel::*
+#. drive::*
+#. flow::*
+#. glow::*
+#. grove::*
+#. mane::*
+#. medical::*
+#. paws::*
+#. solar::*
+#. solid::*
+#. street::*
+#. taste::*
+#. tonic::*
+#. torque::*
+#. volt::*
+#: schema.json
+msgctxt "op"
+msgid "Saturday"
+msgstr "Samedi"
+
+#. atelier::*
+#. bloom::*
+#. brew::*
+#. counsel::*
+#. drive::*
+#. flow::*
+#. glow::*
+#. grove::*
+#. mane::*
+#. medical::*
+#. paws::*
+#. solar::*
+#. solid::*
+#. street::*
+#. taste::*
+#. tonic::*
+#. torque::*
+#. volt::*
+#: schema.json
+msgctxt "op"
+msgid "Sunday"
+msgstr "Dimanche"
+
+#. atelier::*
+#. bloom::*
+#. brew::*
+#. counsel::*
+#. drive::*
+#. flow::*
+#. glow::*
+#. grove::*
+#. mane::*
+#. medical::*
+#. paws::*
+#. solar::*
+#. solid::*
+#. taste::*
+#. tonic::*
+#. torque::*
+#. volt::*
+#: schema.json
+msgctxt "fn"
+msgid "opens"
+msgstr "Heure d'ouverture"
+
+#. atelier::*
+#. bloom::*
+#. brew::*
+#. counsel::*
+#. drive::*
+#. flow::*
+#. glow::*
+#. grove::*
+#. mane::*
+#. medical::*
+#. paws::*
+#. solar::*
+#. solid::*
+#. taste::*
+#. tonic::*
+#. torque::*
+#. volt::*
+#: schema.json
+msgctxt "fh"
+msgid "Opening time in 24 hour format, e.g. 07:30"
+msgstr "Heure d'ouverture au format 24 heures, par exemple 07:30"
+
+#. atelier::*
+#. bloom::*
+#. brew::*
+#. counsel::*
+#. drive::*
+#. flow::*
+#. glow::*
+#. grove::*
+#. mane::*
+#. medical::*
+#. paws::*
+#. solar::*
+#. solid::*
+#. taste::*
+#. tonic::*
+#. torque::*
+#. volt::*
+#: schema.json
+msgctxt "fn"
+msgid "closes"
+msgstr "Heure de fermeture"
+
+#. atelier::*
+#. bloom::*
+#. brew::*
+#. counsel::*
+#. drive::*
+#. flow::*
+#. glow::*
+#. grove::*
+#. mane::*
+#. medical::*
+#. paws::*
+#. solar::*
+#. solid::*
+#. taste::*
+#. torque::*
+#. volt::*
+#: schema.json
+msgctxt "fh"
+msgid "Closing time in 24 hour format, e.g. 17:00"
+msgstr "Heure de fermeture au format 24 heures, par exemple 17:00"
+
+#. atelier::*
+#. bloom::*
+#. drive::*
+#. estate::*
+#. feast::*
+#. street::*
+#: schema.json
+msgctxt "fn"
+msgid "--pico-font-family-display"
+msgstr "Police du titre"
+
+#. atelier::*
+#. bloom::*
+#. drive::*
+#. estate::*
+#. feast::*
+#. street::*
+#: schema.json
+msgctxt "fh"
+msgid "Comma separated list of fonts used for headlines"
+msgstr "Liste de polices séparées par des virgules utilisées pour les titres"
+
+#. atelier::*
+#. bloom::*
+#. drive::*
+#. glow::*
+#. grove::*
+#. launch::*
+#. mane::*
+#. torque::*
+#: schema.json
+msgctxt "fh"
+msgid "Rounding of corners as CSS length, e.g. 1rem or 0 for sharp corners"
+msgstr "Arrondi des angles exprimé en unité de longueur CSS, par exemple 1rem ou 0 pour des angles vifs"
+
+#. aura::*
+#. folio::*
+#. manual::*
+#: schema.json
+msgctxt "fh"
+msgid "Rounding of corners as CSS length, e.g. 0.5rem or 0 for sharp corners"
+msgstr "Arrondi des angles en tant que valeur de longueur CSS, par exemple 0.5rem ou 0 pour des angles vifs"
+
+#. bloom::*
+#. drive::*
+#. estate::*
+#. feast::*
+#: schema.json
+msgctxt "fn"
+msgid "Price"
+msgstr "Prix"
 
 #. bloom::*
 #. brew::*
@@ -2536,19 +2940,6 @@ msgid "Price level of the business, e.g. $$ or €€"
 msgstr "Niveau de prix de l'entreprise, p. ex. $$ ou €€"
 
 #. bloom::*
-#. drive::*
-#. glow::*
-#. grove::*
-#. launch::*
-#. mane::*
-#. tonic::*
-#. torque::*
-#: schema.json
-msgctxt "fn"
-msgid "Notice"
-msgstr "Mention"
-
-#. bloom::*
 #. brew::*
 #. counsel::*
 #. drive::*
@@ -2562,25 +2953,6 @@ msgstr "Mention"
 msgctxt "fn"
 msgid "Action bar"
 msgstr "Barre d'actions"
-
-#. bloom::*
-#. brew::*
-#. drive::*
-#. flow::*
-#. glow::*
-#. mane::*
-#. medical::*
-#. paws::*
-#. solar::*
-#. solid::*
-#. taste::*
-#. tonic::*
-#. torque::*
-#. volt::*
-#: schema.json
-msgctxt "fn"
-msgid "Opening hours"
-msgstr "Horaires d'ouverture"
 
 #. bloom::*
 #. brew::*
@@ -2599,317 +2971,6 @@ msgstr "Horaires d'ouverture"
 msgctxt "fh"
 msgid "Opening hours for each day of the week"
 msgstr "Horaires d'ouverture pour chaque jour de la semaine"
-
-#. bloom::*
-#. brew::*
-#. counsel::*
-#. drive::*
-#. flow::*
-#. glow::*
-#. grove::*
-#. mane::*
-#. medical::*
-#. paws::*
-#. solar::*
-#. solid::*
-#. taste::*
-#. tonic::*
-#. torque::*
-#. volt::*
-#: schema.json
-msgctxt "fn"
-msgid "day"
-msgstr "Jour"
-
-#. bloom::*
-#. brew::*
-#. counsel::*
-#. drive::*
-#. flow::*
-#. glow::*
-#. grove::*
-#. mane::*
-#. medical::*
-#. paws::*
-#. solar::*
-#. solid::*
-#. taste::*
-#. tonic::*
-#. torque::*
-#. volt::*
-#: schema.json
-msgctxt "fh"
-msgid "Day of the week"
-msgstr "Jour de la semaine"
-
-#. bloom::*
-#. brew::*
-#. counsel::*
-#. drive::*
-#. flow::*
-#. glow::*
-#. grove::*
-#. mane::*
-#. medical::*
-#. paws::*
-#. solar::*
-#. solid::*
-#. street::*
-#. taste::*
-#. tonic::*
-#. torque::*
-#. volt::*
-#: schema.json
-msgctxt "op"
-msgid "Monday"
-msgstr "Lundi"
-
-#. bloom::*
-#. brew::*
-#. counsel::*
-#. drive::*
-#. flow::*
-#. glow::*
-#. grove::*
-#. mane::*
-#. medical::*
-#. paws::*
-#. solar::*
-#. solid::*
-#. street::*
-#. taste::*
-#. tonic::*
-#. torque::*
-#. volt::*
-#: schema.json
-msgctxt "op"
-msgid "Tuesday"
-msgstr "Mardi"
-
-#. bloom::*
-#. brew::*
-#. counsel::*
-#. drive::*
-#. flow::*
-#. glow::*
-#. grove::*
-#. mane::*
-#. medical::*
-#. paws::*
-#. solar::*
-#. solid::*
-#. street::*
-#. taste::*
-#. tonic::*
-#. torque::*
-#. volt::*
-#: schema.json
-msgctxt "op"
-msgid "Wednesday"
-msgstr "Mercredi"
-
-#. bloom::*
-#. brew::*
-#. counsel::*
-#. drive::*
-#. flow::*
-#. glow::*
-#. grove::*
-#. mane::*
-#. medical::*
-#. paws::*
-#. solar::*
-#. solid::*
-#. street::*
-#. taste::*
-#. tonic::*
-#. torque::*
-#. volt::*
-#: schema.json
-msgctxt "op"
-msgid "Thursday"
-msgstr "Jeudi"
-
-#. bloom::*
-#. brew::*
-#. counsel::*
-#. drive::*
-#. flow::*
-#. glow::*
-#. grove::*
-#. mane::*
-#. medical::*
-#. paws::*
-#. solar::*
-#. solid::*
-#. street::*
-#. taste::*
-#. tonic::*
-#. torque::*
-#. volt::*
-#: schema.json
-msgctxt "op"
-msgid "Friday"
-msgstr "Vendredi"
-
-#. bloom::*
-#. brew::*
-#. counsel::*
-#. drive::*
-#. flow::*
-#. glow::*
-#. grove::*
-#. mane::*
-#. medical::*
-#. paws::*
-#. solar::*
-#. solid::*
-#. street::*
-#. taste::*
-#. tonic::*
-#. torque::*
-#. volt::*
-#: schema.json
-msgctxt "op"
-msgid "Saturday"
-msgstr "Samedi"
-
-#. bloom::*
-#. brew::*
-#. counsel::*
-#. drive::*
-#. flow::*
-#. glow::*
-#. grove::*
-#. mane::*
-#. medical::*
-#. paws::*
-#. solar::*
-#. solid::*
-#. street::*
-#. taste::*
-#. tonic::*
-#. torque::*
-#. volt::*
-#: schema.json
-msgctxt "op"
-msgid "Sunday"
-msgstr "Dimanche"
-
-#. bloom::*
-#. brew::*
-#. counsel::*
-#. drive::*
-#. flow::*
-#. glow::*
-#. grove::*
-#. mane::*
-#. medical::*
-#. paws::*
-#. solar::*
-#. solid::*
-#. taste::*
-#. tonic::*
-#. torque::*
-#. volt::*
-#: schema.json
-msgctxt "fn"
-msgid "opens"
-msgstr "Heure d'ouverture"
-
-#. bloom::*
-#. brew::*
-#. counsel::*
-#. drive::*
-#. flow::*
-#. glow::*
-#. grove::*
-#. mane::*
-#. medical::*
-#. paws::*
-#. solar::*
-#. solid::*
-#. taste::*
-#. tonic::*
-#. torque::*
-#. volt::*
-#: schema.json
-msgctxt "fh"
-msgid "Opening time in 24 hour format, e.g. 07:30"
-msgstr "Heure d'ouverture au format 24 heures, par exemple 07:30"
-
-#. bloom::*
-#. brew::*
-#. counsel::*
-#. drive::*
-#. flow::*
-#. glow::*
-#. grove::*
-#. mane::*
-#. medical::*
-#. paws::*
-#. solar::*
-#. solid::*
-#. taste::*
-#. tonic::*
-#. torque::*
-#. volt::*
-#: schema.json
-msgctxt "fn"
-msgid "closes"
-msgstr "Heure de fermeture"
-
-#. bloom::*
-#. brew::*
-#. counsel::*
-#. drive::*
-#. flow::*
-#. glow::*
-#. grove::*
-#. mane::*
-#. medical::*
-#. paws::*
-#. solar::*
-#. solid::*
-#. taste::*
-#. torque::*
-#. volt::*
-#: schema.json
-msgctxt "fh"
-msgid "Closing time in 24 hour format, e.g. 17:00"
-msgstr "Heure de fermeture au format 24 heures, par exemple 17:00"
-
-#. bloom::*
-#. drive::*
-#. estate::*
-#. feast::*
-#. street::*
-#: schema.json
-msgctxt "fn"
-msgid "--pico-font-family-display"
-msgstr "Police du titre"
-
-#. bloom::*
-#. drive::*
-#. estate::*
-#. feast::*
-#. street::*
-#: schema.json
-msgctxt "fh"
-msgid "Comma separated list of fonts used for headlines"
-msgstr "Liste de polices séparées par des virgules utilisées pour les titres"
-
-#. bloom::*
-#. drive::*
-#. glow::*
-#. grove::*
-#. launch::*
-#. mane::*
-#. torque::*
-#: schema.json
-msgctxt "fh"
-msgid "Rounding of corners as CSS length, e.g. 1rem or 0 for sharp corners"
-msgstr "Arrondi des angles exprimé en unité de longueur CSS, par exemple 1rem ou 0 pour des angles vifs"
 
 #. brew::*
 #. flow::*
