@@ -2211,8 +2211,8 @@ msgctxt "fh"
 msgid "Custom JavaScript code added to all pages"
 msgstr "Mã JavaScript tùy chỉnh được thêm vào tất cả các trang"
 
-#. atelier::*
 #. aura::*
+#. axis::*
 #. estate::*
 #. folio::*
 #: schema.json
@@ -2220,7 +2220,38 @@ msgctxt "fn"
 msgid "Location"
 msgstr "Vị trí"
 
-#. atelier::*
+#. aura::*
+#. axis::*
+#. bloom::*
+#. brew::*
+#. counsel::*
+#. drive::*
+#. flow::*
+#. folio::*
+#. glow::*
+#. grove::*
+#. mane::*
+#. medical::*
+#. paws::*
+#. solar::*
+#. solid::*
+#. tonic::*
+#. torque::*
+#. volt::*
+#: schema.json
+msgctxt "fn"
+msgid "email"
+msgstr "Email"
+
+#. aura::*
+#. folio::*
+#. manual::*
+#: schema.json
+msgctxt "fh"
+msgid "Rounding of corners as CSS length, e.g. 0.5rem or 0 for sharp corners"
+msgstr "Làm tròn góc dưới dạng đơn vị độ dài CSS, ví dụ: 0.5rem hoặc 0 để có các góc nhọn"
+
+#. axis::*
 #. drive::*
 #. estate::*
 #: schema.json
@@ -2228,7 +2259,7 @@ msgctxt "fn"
 msgid "Status"
 msgstr "Trạng thái"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. drive::*
 #: schema.json
@@ -2236,7 +2267,7 @@ msgctxt "fh"
 msgid "Optional introduction shown below the headline"
 msgstr ""
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. drive::*
 #: schema.json
@@ -2244,7 +2275,7 @@ msgctxt "op"
 msgid "Grid"
 msgstr ""
 
-#. atelier::*
+#. axis::*
 #. drive::*
 #. estate::*
 #: schema.json
@@ -2252,7 +2283,7 @@ msgctxt "fn"
 msgid "Show filters"
 msgstr "Hiển thị bộ lọc"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2274,7 +2305,7 @@ msgctxt "fn"
 msgid "Street address"
 msgstr "Địa chỉ"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2297,7 +2328,7 @@ msgctxt "fh"
 msgid "Street and house number"
 msgstr "Tên đường và số nhà"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2319,7 +2350,7 @@ msgctxt "fn"
 msgid "Postal code"
 msgstr "Mã bưu chính"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2341,7 +2372,7 @@ msgctxt "fh"
 msgid "Postal code of the business"
 msgstr "Mã bưu chính của doanh nghiệp"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2366,7 +2397,7 @@ msgctxt "fn"
 msgid "City"
 msgstr "Thành phố"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2388,7 +2419,7 @@ msgctxt "fh"
 msgid "City the business is located in"
 msgstr "Thành phố nơi doanh nghiệp đặt trụ sở"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2412,7 +2443,7 @@ msgctxt "fn"
 msgid "Country code"
 msgstr "Mã quốc gia"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2436,7 +2467,7 @@ msgctxt "fh"
 msgid "Two letter ISO country code, e.g. DE or US"
 msgstr "Mã quốc gia ISO gồm hai chữ cái, ví dụ DE hoặc US"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2460,30 +2491,7 @@ msgctxt "fn"
 msgid "telephone"
 msgstr "Điện thoại"
 
-#. atelier::*
-#. aura::*
-#. bloom::*
-#. brew::*
-#. counsel::*
-#. drive::*
-#. flow::*
-#. folio::*
-#. glow::*
-#. grove::*
-#. mane::*
-#. medical::*
-#. paws::*
-#. solar::*
-#. solid::*
-#. tonic::*
-#. torque::*
-#. volt::*
-#: schema.json
-msgctxt "fn"
-msgid "email"
-msgstr "Email"
-
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. drive::*
 #. glow::*
@@ -2497,7 +2505,7 @@ msgctxt "fn"
 msgid "Notice"
 msgstr "Lưu ý"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. drive::*
@@ -2517,7 +2525,7 @@ msgctxt "fn"
 msgid "Opening hours"
 msgstr "Giờ mở cửa"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2539,7 +2547,7 @@ msgctxt "fn"
 msgid "day"
 msgstr "Ngày trong tuần"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2561,7 +2569,7 @@ msgctxt "fh"
 msgid "Day of the week"
 msgstr "Ngày trong tuần"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2584,7 +2592,7 @@ msgctxt "op"
 msgid "Monday"
 msgstr "Thứ Hai"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2607,7 +2615,7 @@ msgctxt "op"
 msgid "Tuesday"
 msgstr "Thứ Ba"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2630,7 +2638,7 @@ msgctxt "op"
 msgid "Wednesday"
 msgstr "Thứ Tư"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2653,7 +2661,7 @@ msgctxt "op"
 msgid "Thursday"
 msgstr "Thứ Năm"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2676,7 +2684,7 @@ msgctxt "op"
 msgid "Friday"
 msgstr "Thứ Sáu"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2699,7 +2707,7 @@ msgctxt "op"
 msgid "Saturday"
 msgstr "Thứ Bảy"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2722,7 +2730,7 @@ msgctxt "op"
 msgid "Sunday"
 msgstr "Chủ Nhật"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2744,7 +2752,7 @@ msgctxt "fn"
 msgid "opens"
 msgstr "Mở cửa"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2766,7 +2774,7 @@ msgctxt "fh"
 msgid "Opening time in 24 hour format, e.g. 07:30"
 msgstr "Giờ mở cửa theo định dạng 24 giờ, ví dụ 07:30"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2788,7 +2796,7 @@ msgctxt "fn"
 msgid "closes"
 msgstr "Đóng cửa"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2809,7 +2817,7 @@ msgctxt "fh"
 msgid "Closing time in 24 hour format, e.g. 17:00"
 msgstr "Giờ đóng cửa theo định dạng 24 giờ, ví dụ 17:00"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. drive::*
 #. estate::*
@@ -2820,7 +2828,7 @@ msgctxt "fn"
 msgid "--pico-font-family-display"
 msgstr "Phông chữ tiêu đề"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. drive::*
 #. estate::*
@@ -2831,7 +2839,7 @@ msgctxt "fh"
 msgid "Comma separated list of fonts used for headlines"
 msgstr "Danh sách phông chữ phân tách bằng dấu phẩy dùng cho tiêu đề"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. drive::*
 #. glow::*
@@ -2843,14 +2851,6 @@ msgstr "Danh sách phông chữ phân tách bằng dấu phẩy dùng cho tiêu 
 msgctxt "fh"
 msgid "Rounding of corners as CSS length, e.g. 1rem or 0 for sharp corners"
 msgstr "Làm tròn góc dưới dạng đơn vị độ dài CSS, ví dụ: 1rem hoặc 0 để có các góc nhọn"
-
-#. aura::*
-#. folio::*
-#. manual::*
-#: schema.json
-msgctxt "fh"
-msgid "Rounding of corners as CSS length, e.g. 0.5rem or 0 for sharp corners"
-msgstr "Làm tròn góc dưới dạng đơn vị độ dài CSS, ví dụ: 0.5rem hoặc 0 để có các góc nhọn"
 
 #. bloom::*
 #. drive::*

@@ -2211,8 +2211,8 @@ msgctxt "fh"
 msgid "Custom JavaScript code added to all pages"
 msgstr "모든 페이지에 추가되는 사용자 정의 JavaScript 코드"
 
-#. atelier::*
 #. aura::*
+#. axis::*
 #. estate::*
 #. folio::*
 #: schema.json
@@ -2220,7 +2220,38 @@ msgctxt "fn"
 msgid "Location"
 msgstr "위치"
 
-#. atelier::*
+#. aura::*
+#. axis::*
+#. bloom::*
+#. brew::*
+#. counsel::*
+#. drive::*
+#. flow::*
+#. folio::*
+#. glow::*
+#. grove::*
+#. mane::*
+#. medical::*
+#. paws::*
+#. solar::*
+#. solid::*
+#. tonic::*
+#. torque::*
+#. volt::*
+#: schema.json
+msgctxt "fn"
+msgid "email"
+msgstr "이메일"
+
+#. aura::*
+#. folio::*
+#. manual::*
+#: schema.json
+msgctxt "fh"
+msgid "Rounding of corners as CSS length, e.g. 0.5rem or 0 for sharp corners"
+msgstr "CSS 길이 단위로 모서리 반경 지정: 예: 0.5rem 또는 날카로운 모서리를 원할 경우 0"
+
+#. axis::*
 #. drive::*
 #. estate::*
 #: schema.json
@@ -2228,7 +2259,7 @@ msgctxt "fn"
 msgid "Status"
 msgstr "상태"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. drive::*
 #: schema.json
@@ -2236,7 +2267,7 @@ msgctxt "fh"
 msgid "Optional introduction shown below the headline"
 msgstr "헤드라인 아래에 표시되는 선택적 소개문"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. drive::*
 #: schema.json
@@ -2244,7 +2275,7 @@ msgctxt "op"
 msgid "Grid"
 msgstr "그리드"
 
-#. atelier::*
+#. axis::*
 #. drive::*
 #. estate::*
 #: schema.json
@@ -2252,7 +2283,7 @@ msgctxt "fn"
 msgid "Show filters"
 msgstr "필터 표시"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2274,7 +2305,7 @@ msgctxt "fn"
 msgid "Street address"
 msgstr "주소"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2297,7 +2328,7 @@ msgctxt "fh"
 msgid "Street and house number"
 msgstr "도로명과 건물 번호"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2319,7 +2350,7 @@ msgctxt "fn"
 msgid "Postal code"
 msgstr "우편번호"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2341,7 +2372,7 @@ msgctxt "fh"
 msgid "Postal code of the business"
 msgstr "업체 우편번호"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2366,7 +2397,7 @@ msgctxt "fn"
 msgid "City"
 msgstr "도시"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2388,7 +2419,7 @@ msgctxt "fh"
 msgid "City the business is located in"
 msgstr "업체가 위치한 도시"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2412,7 +2443,7 @@ msgctxt "fn"
 msgid "Country code"
 msgstr "국가 코드"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2436,7 +2467,7 @@ msgctxt "fh"
 msgid "Two letter ISO country code, e.g. DE or US"
 msgstr "두 자리 ISO 국가 코드(예: DE 또는 US)"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2460,30 +2491,7 @@ msgctxt "fn"
 msgid "telephone"
 msgstr "전화번호"
 
-#. atelier::*
-#. aura::*
-#. bloom::*
-#. brew::*
-#. counsel::*
-#. drive::*
-#. flow::*
-#. folio::*
-#. glow::*
-#. grove::*
-#. mane::*
-#. medical::*
-#. paws::*
-#. solar::*
-#. solid::*
-#. tonic::*
-#. torque::*
-#. volt::*
-#: schema.json
-msgctxt "fn"
-msgid "email"
-msgstr "이메일"
-
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. drive::*
 #. glow::*
@@ -2497,7 +2505,7 @@ msgctxt "fn"
 msgid "Notice"
 msgstr "안내"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. drive::*
@@ -2517,7 +2525,7 @@ msgctxt "fn"
 msgid "Opening hours"
 msgstr "영업시간"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2539,7 +2547,7 @@ msgctxt "fn"
 msgid "day"
 msgstr "요일"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2561,7 +2569,7 @@ msgctxt "fh"
 msgid "Day of the week"
 msgstr "요일"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2584,7 +2592,7 @@ msgctxt "op"
 msgid "Monday"
 msgstr "월요일"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2607,7 +2615,7 @@ msgctxt "op"
 msgid "Tuesday"
 msgstr "화요일"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2630,7 +2638,7 @@ msgctxt "op"
 msgid "Wednesday"
 msgstr "수요일"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2653,7 +2661,7 @@ msgctxt "op"
 msgid "Thursday"
 msgstr "목요일"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2676,7 +2684,7 @@ msgctxt "op"
 msgid "Friday"
 msgstr "금요일"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2699,7 +2707,7 @@ msgctxt "op"
 msgid "Saturday"
 msgstr "토요일"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2722,7 +2730,7 @@ msgctxt "op"
 msgid "Sunday"
 msgstr "일요일"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2744,7 +2752,7 @@ msgctxt "fn"
 msgid "opens"
 msgstr "여는 시간"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2766,7 +2774,7 @@ msgctxt "fh"
 msgid "Opening time in 24 hour format, e.g. 07:30"
 msgstr "24시간 형식의 오픈 시간(예: 07:30)"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2788,7 +2796,7 @@ msgctxt "fn"
 msgid "closes"
 msgstr "닫는 시간"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2809,7 +2817,7 @@ msgctxt "fh"
 msgid "Closing time in 24 hour format, e.g. 17:00"
 msgstr "24시간 형식의 마감 시간(예: 17:00)"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. drive::*
 #. estate::*
@@ -2820,7 +2828,7 @@ msgctxt "fn"
 msgid "--pico-font-family-display"
 msgstr "제목 글꼴"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. drive::*
 #. estate::*
@@ -2831,7 +2839,7 @@ msgctxt "fh"
 msgid "Comma separated list of fonts used for headlines"
 msgstr "제목에 사용할 쉼표로 구분된 글꼴 목록"
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. drive::*
 #. glow::*
@@ -2843,14 +2851,6 @@ msgstr "제목에 사용할 쉼표로 구분된 글꼴 목록"
 msgctxt "fh"
 msgid "Rounding of corners as CSS length, e.g. 1rem or 0 for sharp corners"
 msgstr "CSS 길이 단위로 모서리 둥글림 설정 (예: 날카로운 모서리의 경우 1rem 또는 0)"
-
-#. aura::*
-#. folio::*
-#. manual::*
-#: schema.json
-msgctxt "fh"
-msgid "Rounding of corners as CSS length, e.g. 0.5rem or 0 for sharp corners"
-msgstr "CSS 길이 단위로 모서리 반경 지정: 예: 0.5rem 또는 날카로운 모서리를 원할 경우 0"
 
 #. bloom::*
 #. drive::*

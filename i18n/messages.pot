@@ -2210,8 +2210,8 @@ msgctxt "fh"
 msgid "Custom JavaScript code added to all pages"
 msgstr ""
 
-#. atelier::*
 #. aura::*
+#. axis::*
 #. estate::*
 #. folio::*
 #: schema.json
@@ -2219,7 +2219,38 @@ msgctxt "fn"
 msgid "Location"
 msgstr ""
 
-#. atelier::*
+#. aura::*
+#. axis::*
+#. bloom::*
+#. brew::*
+#. counsel::*
+#. drive::*
+#. flow::*
+#. folio::*
+#. glow::*
+#. grove::*
+#. mane::*
+#. medical::*
+#. paws::*
+#. solar::*
+#. solid::*
+#. tonic::*
+#. torque::*
+#. volt::*
+#: schema.json
+msgctxt "fn"
+msgid "email"
+msgstr ""
+
+#. aura::*
+#. folio::*
+#. manual::*
+#: schema.json
+msgctxt "fh"
+msgid "Rounding of corners as CSS length, e.g. 0.5rem or 0 for sharp corners"
+msgstr ""
+
+#. axis::*
 #. drive::*
 #. estate::*
 #: schema.json
@@ -2227,7 +2258,7 @@ msgctxt "fn"
 msgid "Status"
 msgstr ""
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. drive::*
 #: schema.json
@@ -2235,7 +2266,7 @@ msgctxt "fh"
 msgid "Optional introduction shown below the headline"
 msgstr ""
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. drive::*
 #: schema.json
@@ -2243,7 +2274,7 @@ msgctxt "op"
 msgid "Grid"
 msgstr ""
 
-#. atelier::*
+#. axis::*
 #. drive::*
 #. estate::*
 #: schema.json
@@ -2251,7 +2282,7 @@ msgctxt "fn"
 msgid "Show filters"
 msgstr ""
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2273,7 +2304,7 @@ msgctxt "fn"
 msgid "Street address"
 msgstr ""
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2296,7 +2327,7 @@ msgctxt "fh"
 msgid "Street and house number"
 msgstr ""
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2318,7 +2349,7 @@ msgctxt "fn"
 msgid "Postal code"
 msgstr ""
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2340,7 +2371,7 @@ msgctxt "fh"
 msgid "Postal code of the business"
 msgstr ""
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2365,7 +2396,7 @@ msgctxt "fn"
 msgid "City"
 msgstr ""
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2387,7 +2418,7 @@ msgctxt "fh"
 msgid "City the business is located in"
 msgstr ""
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2411,7 +2442,7 @@ msgctxt "fn"
 msgid "Country code"
 msgstr ""
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2435,7 +2466,7 @@ msgctxt "fh"
 msgid "Two letter ISO country code, e.g. DE or US"
 msgstr ""
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2459,30 +2490,7 @@ msgctxt "fn"
 msgid "telephone"
 msgstr ""
 
-#. atelier::*
-#. aura::*
-#. bloom::*
-#. brew::*
-#. counsel::*
-#. drive::*
-#. flow::*
-#. folio::*
-#. glow::*
-#. grove::*
-#. mane::*
-#. medical::*
-#. paws::*
-#. solar::*
-#. solid::*
-#. tonic::*
-#. torque::*
-#. volt::*
-#: schema.json
-msgctxt "fn"
-msgid "email"
-msgstr ""
-
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. drive::*
 #. glow::*
@@ -2496,7 +2504,7 @@ msgctxt "fn"
 msgid "Notice"
 msgstr ""
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. drive::*
@@ -2516,7 +2524,7 @@ msgctxt "fn"
 msgid "Opening hours"
 msgstr ""
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2538,7 +2546,7 @@ msgctxt "fn"
 msgid "day"
 msgstr ""
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2560,7 +2568,7 @@ msgctxt "fh"
 msgid "Day of the week"
 msgstr ""
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2583,7 +2591,7 @@ msgctxt "op"
 msgid "Monday"
 msgstr ""
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2606,7 +2614,7 @@ msgctxt "op"
 msgid "Tuesday"
 msgstr ""
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2629,7 +2637,7 @@ msgctxt "op"
 msgid "Wednesday"
 msgstr ""
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2652,7 +2660,7 @@ msgctxt "op"
 msgid "Thursday"
 msgstr ""
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2675,7 +2683,7 @@ msgctxt "op"
 msgid "Friday"
 msgstr ""
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2698,7 +2706,7 @@ msgctxt "op"
 msgid "Saturday"
 msgstr ""
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2721,7 +2729,7 @@ msgctxt "op"
 msgid "Sunday"
 msgstr ""
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2743,7 +2751,7 @@ msgctxt "fn"
 msgid "opens"
 msgstr ""
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2765,7 +2773,7 @@ msgctxt "fh"
 msgid "Opening time in 24 hour format, e.g. 07:30"
 msgstr ""
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2787,7 +2795,7 @@ msgctxt "fn"
 msgid "closes"
 msgstr ""
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. brew::*
 #. counsel::*
@@ -2808,7 +2816,7 @@ msgctxt "fh"
 msgid "Closing time in 24 hour format, e.g. 17:00"
 msgstr ""
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. drive::*
 #. estate::*
@@ -2819,7 +2827,7 @@ msgctxt "fn"
 msgid "--pico-font-family-display"
 msgstr ""
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. drive::*
 #. estate::*
@@ -2830,7 +2838,7 @@ msgctxt "fh"
 msgid "Comma separated list of fonts used for headlines"
 msgstr ""
 
-#. atelier::*
+#. axis::*
 #. bloom::*
 #. drive::*
 #. glow::*
@@ -2841,14 +2849,6 @@ msgstr ""
 #: schema.json
 msgctxt "fh"
 msgid "Rounding of corners as CSS length, e.g. 1rem or 0 for sharp corners"
-msgstr ""
-
-#. aura::*
-#. folio::*
-#. manual::*
-#: schema.json
-msgctxt "fh"
-msgid "Rounding of corners as CSS length, e.g. 0.5rem or 0 for sharp corners"
 msgstr ""
 
 #. bloom::*
